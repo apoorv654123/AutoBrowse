@@ -1,5 +1,7 @@
 # 🤖 AutoBrowse – AI Browser Agent
 
+Demo Video Link: https://youtu.be/gUY67wgBUbI
+
 AutoBrowse is an **AI-powered browser automation agent** built with:
 - [Next.js](https://nextjs.org/) (v15, TypeScript)
 - [Vercel AI SDK](https://sdk.vercel.ai/)
